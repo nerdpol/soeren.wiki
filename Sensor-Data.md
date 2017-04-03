@@ -8,6 +8,11 @@ struct control_sensor_struct{
   float volt; 
 };
 
+typedef control_sensor_struct flightcontrol_sensors_t;
+
+flightcontrol_sensors_t flightcontrol_sensors;
+   
+Adafruit_BMP085_Unified bmp = Adafruit_BMP085_Unified(10085);
 
 Zugehörige Setup Funktionen
   setup_pres_temp();  
