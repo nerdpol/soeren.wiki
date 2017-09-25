@@ -4,3 +4,4 @@ Groudstation MAP Ideen / Konzepte / sonstiges:
 - Vorhergehende Route mitaufzeichnen
 - Alle / Nächsten Waypoint zeigen
 - Lufträume
+- Höhe
