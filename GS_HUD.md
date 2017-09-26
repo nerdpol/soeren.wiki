@@ -4,7 +4,11 @@ Groudstation HUD Ideen / Konzepte / sonstiges:
 - cairo (python) bietet sich an?
 - arch: 
   - pyhton3 (pacman -S python)
-  - gtk (pacman -S pygtk)
+  - pygtk (pacman -S pygtk)
+  - pacman -S python-cairo
+  - pacman -S python-gobject
+  - pacman -S cairo
 - debian:
   - python3 (apt-get install python3)
-  - gtk (apt-get install pygtk)
+  - pygtk (apt-get install pygtk)
+  - sudo apt-get install python-gobject-cairo
