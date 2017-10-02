@@ -7,4 +7,4 @@ Groudstation HUD Ideen / Konzepte / sonstiges:
   - ```pacman -S python pygtk python-cairo python-gobject cairo```
 - debian:
   - python3, pygtk, python-gobject-cairo
-  - ```apt-get install python3 pygtk python-gobject-cairo```
+  - ```apt-get install python3 python-gtk2-dbg```
