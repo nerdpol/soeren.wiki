@@ -8,3 +8,7 @@ Groudstation HUD Ideen / Konzepte / sonstiges:
 - debian:
   - python3, pygtk, python-gobject-cairo
   - ```apt-get install python3 python-gtk2-dbg```
+
+- TODO 
+  - Himmelsrichtungen (mit bar)
+  - Höhen- und Geschwindigkeitsverlauf (Diagramm via Ringpuffer)
