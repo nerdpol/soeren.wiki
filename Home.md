@@ -1,1 +1,3 @@
-Welcome to the soeren wiki!
+# SOEREN
+
+Self On-Earth Returning Experimental Navigator
