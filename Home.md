@@ -6,12 +6,14 @@ Self On-Earth Returning Experimental Navigator
 
   * Shuttle
     * Hardware
-      * [ ] Controller PCB ()
-      * [ ] Power Management PCB ()
-      * [ ] Chassis ()
-      * [ ] Recovery
-      * [ ] Launch
-      * [ ] Watchdog/Heartbeat
+      * [ ] ☸️ Controller PCB (R)
+      * [ ] 🔋 Power Management PCB ()
+      * [ ] 🛩 Shuttle
+      * [ ] 🚗 Chassis ()
+      * [ ] ☂️ Recovery
+      * [ ] 🚀 Launch
+      * [ ] 💓 Watchdog/Heartbeat
+      * [ ] 📷 GoPro/Camera
     * Software
       * [ ] Regulators
       * [ ] Sensors & Data Fusion
@@ -24,19 +26,20 @@ Self On-Earth Returning Experimental Navigator
     * [ ] Rotator
 
   * Physical
-    * [ ] Launch Checklist
-    * [ ] Network
+    * [ ] ☑️ Launch Checklist
+    * [ ] 💻 Network
 
   * Ground Station
     * HUD/Vis
       * [ ] Instrument panel
-      * [ ] History Graphs
-      * [ ] Map
+      * [ ] 📈 History Graphs
+      * [ ] 🗺 Map
       * [ ] Data Logger
-      * [ ] FPV
+      * [ ] 📷 FPV
+      * [ ] 🔈 Voice
     * Radio
-      * [ ] Multiplexer/Heartbeat
+      * [ ] 💓 Multiplexer/Heartbeat
     * Control
-      * [ ] Main Control
-      * [ ] Manual Pilot
-      * [ ] Auto Pilot Control
+      * [ ] 🎛 Main Control
+      * [ ] 🕹 Manual Pilot
+      * [ ] ✈️ Auto Pilot Control
